@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sana H B — Portfolio</title>
+  <meta name="description" content="Portfolio of Sana H B — Software Engineer & Frontend Developer" />
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#121823; --ink:#e6edf3; --muted:#9fb0c3; --brand:#6ee7ff; --accent:#a3ffb0; --ring:#6ee7ff55;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji"; color:var(--ink); background:linear-gradient(180deg,#0a0e13 0%, #0b1117 100%);} 
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,15,20,.7);backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid #1c2533}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 6px 18px var(--ring)}
+    .brand h1{font-size:18px;letter-spacing:.4px;margin:0}
+    nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    nav a{padding:8px 10px;border-radius:10px}
+    nav a:focus, nav a:hover{outline:none;background:#192233}
+
+    .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;padding:56px 0}
+    .card{background:linear-gradient(180deg, #0e1420, #0b1118); border:1px solid #1e2a3a; border-radius:18px; padding:22px; box-shadow:0 6px 20px #00000055}
+    .hero h2{font-size:36px;line-height:1.2;margin:.2em 0 .3em}
+    .hero p{color:var(--muted)}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid #2a3b52;border-radius:999px;font-size:13px;color:#b8c6d8}
+    .actions{display:flex;gap:12px;margin-top:18px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid #29425b;background:#132034;color:var(--ink);text-decoration:none;font-weight:600}
+    .btn.primary{background:linear-gradient(135deg, #1a9fff, #39d0ff); color:#00101a; border:none}
+    .btn:hover{transform:translateY(-1px)}
+
+    section{padding:36px 0}
+    section h3{font-size:24px;margin:0 0 16px}
+    .grid{display:grid;gap:16px}
+    @media(min-width:700px){.grid.cols-2{grid-template-columns:1fr 1fr}.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+
+    .list{display:grid;gap:10px}
+    .list li{background:#0c141f;border:1px solid #1e2a3a;padding:12px 14px;border-radius:12px}
+
+    .exp{display:grid;gap:14px}
+    .exp-item{display:grid;gap:6px;padding:16px;border:1px solid #1e2a3a;background:#0c141f;border-radius:14px}
+    .exp-item .title{font-weight:700}
+    .exp-item .meta{color:var(--muted);font-size:14px}
+    .exp-item ul{margin:6px 0 0 18px}
+
+    .project{display:grid;gap:10px;padding:16px;border:1px solid #1e2a3a;background:#0c141f;border-radius:14px}
+    .project h4{margin:0}
+    .project .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:4px 8px;border-radius:999px;border:1px solid #2a3b52;color:#9cc0e6}
+
+    .edu{display:grid;gap:10px}
+    .edu-item{padding:14px;border:1px solid #1e2a3a;background:#0c141f;border-radius:14px}
+
+    footer{padding:28px 0;border-top:1px solid #1c2533;color:#aab7c7}
+
+    /* extras */
+    .kbd{border:1px solid #2a3b52;border-bottom-width:3px;padding:0 6px;border-radius:6px;background:#0f1927;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand" aria-label="Site brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>Sana H B</h1>
+      </div>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <span class="badge">Software Engineer • Frontend Developer</span>
+        <h2>Building clean, responsive interfaces that convert.</h2>
+        <p>
+          I design and ship performant web experiences with a user‑first mindset — from component systems to production deployments and A/B tests.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projects" aria-label="Jump to projects">View Projects</a>
+          <a class="btn" href="#contact" aria-label="Contact Sana">Contact Me</a>
+        </div>
+      </div>
+      <div class="card" role="img" aria-label="Decorative gradient card"></div>
+    </section>
+
+    <section id="about">
+      <h3>About</h3>
+      <div class="card">
+        <p>
+          I'm a software engineer focused on frontend development: responsive UI, clean code, accessibility and performance. I collaborate across design, marketing and QA to deliver pixel‑perfect, measurable results.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h3>Skills</h3>
+      <div class="grid cols-3">
+        <div class="card">
+          <strong>Languages & Frameworks</strong>
+          <ul class="list" aria-label="Languages and frameworks">
+            <li>JavaScript (ES6+)</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Tools & Platforms</strong>
+          <ul class="list" aria-label="Tools and platforms">
+            <li>GitHub</li>
+            <li>CMS workflows</li>
+            <li>Google Tag Manager & Analytics</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Design & Practices</strong>
+          <ul class="list" aria-label="Design and practices">
+            <li>UI/UX fundamentals</li>
+            <li>Layout & accessibility</li>
+            <li>Performance optimization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h3>Projects</h3>
+      <div class="grid cols-2">
+        <article class="project" aria-labelledby="p1">
+          <div>
+            <h4 id="p1">Moto Flash (Motorola)</h4>
+            <p>
+              Frontend components for multiple device families with consistent UX across environments, production‑ready builds, and cross‑browser polish.
+            </p>
+            <ul>
+              <li>Custom layouts & interactive elements in HTML, CSS, JS</li>
+              <li>Collaborated with designers for pixel‑perfect UI</li>
+              <li>QA coordination, debugging and deployment to UAT & prod</li>
+              <li>CSS refinements to improve load time and performance</li>
+            </ul>
+          </div>
+          <div class="tags" aria-label="Technologies">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project" aria-labelledby="p2">
+          <div>
+            <h4 id="p2">Learning Management System (LMS)</h4>
+            <p>Full‑stack LMS with authentication, media handling and dashboards.</p>
+            <ul>
+              <li>Next.js, Node.js, Express, MongoDB</li>
+              <li>Cloudinary for images, Multer for uploads</li>
+              <li>JWT‑based secure login</li>
+            </ul>
+          </div>
+          <div class="tags">
+            <span class="tag">Next.js</span><span class="tag">Node</span><span class="tag">MongoDB</span>
+          </div>
+        </article>
+
+        <article class="project" aria-labelledby="p3">
+          <div>
+            <h4 id="p3">IoT Air & Sound Monitoring</h4>
+            <p>Sensor‑driven prototype sending real‑time environment data to a server for monitoring and reporting.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">IoT</span><span class="tag">Realtime</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h3>Experience</h3>
+      <div class="exp">
+        <div class="exp-item">
+          <div class="title">Software Engineer — Digital Mind Consultancy Services Pvt. Ltd.</div>
+          <div class="meta">March 2025 – Present • Bengaluru</div>
+          <ul>
+            <li>Develop and maintain responsive, high‑performance WordPress websites aligned to marketing goals.</li>
+            <li>Design optimized landing pages and custom web tools to boost conversions and interactivity.</li>
+            <li>Enhance features using HTML, CSS, JS; ensure accessibility and security best practices.</li>
+            <li>Implement GTM/GA conversions, run A/B tests, and analyze performance.</li>
+            <li>Handle maintenance, debugging, and production stability.</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="title">Web Developer — Immensphere IT Services</div>
+          <div class="meta">Dec 2023 – Jan 2025</div>
+          <ul>
+            <li>Shipped responsive web apps with a focus on performance and usability.</li>
+            <li>Built UI components and ensured cross‑browser compatibility.</li>
+            <li>Maintained clean version control and code reviews.</li>
+          </ul>
+        </div>
+        <div class="exp-item">
+          <div class="title">Trainee Intern — Sandoor Power Company Pvt. Ltd. (Hydro)</div>
+          <div class="meta">—</div>
+          <ul>
+            <li>Exposure to industrial operations and systems.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3>Education</h3>
+      <div class="edu">
+        <div class="edu-item">
+          <strong>Web Development Training — Masai School</strong>
+          <div class="meta">2023</div>
+        </div>
+        <div class="edu-item">
+          <strong>B.E. Electrical & Electronics — VTU</strong>
+          <div class="meta">2018–2022</div>
+        </div>
+        <div class="edu-item">
+          <strong>Pre‑University — Excellent PU College</strong>
+          <div class="meta">2018</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <div class="grid cols-2">
+        <div class="card">
+          <p>Open to opportunities and collaborations. Drop a note — I'll get back quickly.</p>
+          <p><span class="kbd">Email</span> <a href="mailto:sanabuden06@gmail.com">sanabuden06@gmail.com</a></p>
+          <p><span class="kbd">Phone</span> <a href="tel:+916361312832">+91 63613 12832</a></p>
+        </div>
+        <div class="card">
+          <p><strong>Links</strong></p>
+          <ul class="list">
+            <li><a href="#" aria-label="Resume download">Sana H B Updated Resume.pdf</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Small enhancement: current year + smooth scrolling
+    document.getElementById('y').textContent = new Date().getFullYear();
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
